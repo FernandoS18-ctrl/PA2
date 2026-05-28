@@ -1,0 +1,234 @@
+:root {
+--rojo-vino: #7b1c2e;
+--fondo: #3a3a3a;
+--oscuro: #1a1a1a;
+--gris-texto: #cccccc;
+--blanco: #ffffff;
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: sans-serif;
+}
+body {
+background-color: var(--fondo);
+color: var(--gris-texto);
+}
+/* PORTADA */
+.portada {
+width: 100%;
+height: 100vh;
+background-image: url(img/Fondo.avif);
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.contenido-portada {
+text-align: center;
+color: var(--blanco);
+padding: 20px;
+}
+.contenido-portada h1 {
+font-size: 5rem;
+font-style: italic;
+margin-bottom: 15px;
+color: var(--rojo-vino);
+text-shadow: 2px 2px 5px rgba(0,0,0,0.9);
+}
+.contenido-portada p.slogan {
+font-size: 1.1rem;
+margin-bottom: 40px;
+font-style: italic;
+color: #ffffff;
+text-shadow: 1px 1px 4px rgba(0,0,0,0.9);
+}
+/* HEADER */
+header {
+position: fixed;
+top: 0;
+width: 100%;
+background-color: var(--oscuro);
+border-bottom: 3px solid var(--rojo-vino);
+padding: 15px;
+text-align: center;
+z-index: 1000;
+}
+header h1 {
+font-size: 2rem;
+font-style: italic;
+color: var(--blanco);
+margin-bottom: 10px;
+}
+/* NAV */
+nav {
+display: flex;
+justify-content: center;
+gap: 30px;
+margin-bottom: 15px;
+}
+nav a {
+text-decoration: none;
+color:var(--blanco);
+font-size: 0.85rem;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+padding-bottom: 3px;
+border-bottom: 2px solid transparent;
+transition: all 0.3s ease;
+}
+nav a:hover, nav a.activo {
+color: var(--blanco);
+border-bottom: 2px solid var(--rojo-vino);
+}
+/* MAIN */
+main {
+  max-width: 800px;
+  margin: 140px auto 40px auto;
+  padding: 0 20px;
+}
+/* texto */
+p {
+line-height: 1.8;
+color: var(--gris-texto);
+margin-bottom: 15px;
+text-align: justify;
+}
+/* BLOG */
+.blog-banner {
+width: 100%;
+height: 300px;
+object-fit: cover;
+border-radius: 6px;
+margin-bottom: 25px;
+}
+article h2 {
+font-size: 1.5rem;
+color: var(--blanco);
+margin-bottom: 10px;
+}
+.blog-autor {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+margin-bottom: 15px;
+}
+.autor-info {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 4px;
+}
+.autor-info img {
+width: 55px;
+height: 55px;
+border-radius: 50%;
+object-fit: cover;
+border: 2px solid var(--rojo-vino);
+}
+.autor-info p {
+font-size: 0.8rem;
+margin: 0;
+text-align: center;
+}
+.blog-imagen-contenido {
+display: flex;
+gap: 20px;
+align-items: flex-start;
+margin: 20px 0;
+}
+.blog-imagen-contenido img {
+width: 180px;
+height: 130px;
+object-fit: cover;
+border-radius: 6px;
+flex-shrink: 0;
+}
+/* REDES */
+.redes {
+display: flex;
+justify-content: center;
+gap: 12px;
+margin-top: 10px;
+margin-bottom: 30px;
+}
+.redes a {
+color: var(--blanco);
+font-size: 1.3rem;
+width: 38px;
+height: 38px;
+border: 2px solid var(--gris-texto);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+transition: all 0.3s ease;
+}
+.redes a:hover {
+background-color: var(--rojo-vino);
+border-color: var(--rojo-vino);
+}
+/* GALERÍA */
+.galeria-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+margin-top: 20px;
+}
+.galeria-item {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 8px;
+width: 220px;
+}
+.galeria-item img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+border-radius: 6px;
+filter: grayscale(30%);
+transition: all 0.4s ease;
+}
+.galeria-item img:hover {
+filter: grayscale(0%) brightness(1.1);
+transform: scale(1.05);
+}
+.galeria-item p {
+font-style: italic;
+font-size: 0.85rem;
+color: #888;
+text-align: center;
+}
+/* VIDEOS */
+.videos-seccion {
+margin-bottom: 40px;
+}
+.video-responsive {
+position: relative;
+padding-bottom: 56.25%;
+height: 0;
+overflow: hidden;
+}
+.video-responsive iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: none;
+}
+/* FOOTER */
+footer {
+background-color: var(--oscuro);
+border-top: 3px solid var(--rojo-vino);
+text-align: center;
+padding: 20px;
+color: #888;
+font-size: 0.85rem;
+}
